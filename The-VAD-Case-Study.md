@@ -10,4 +10,4 @@ In our experiments, we aimed to benchmark different LLMs. We selected GPT-4o [13
 
 The overall workflow, from the use of natural language definitions for generating LESS requirements to test case generation, is illustrated in [this diagram](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/images/workflow.png).
 
-#### From Natural Language (NL) requirements to LESS-Formatter requirements:
+#### From Natural Language (NL) requirements to LESS-Formatted requirements:
