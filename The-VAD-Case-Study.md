@@ -12,7 +12,9 @@ Meta-Llama-3-8B-Instruct as a smaller, locally deployable model.
 
 **Why these models?**
 
-We selected GPT-4o as it was the most capable freely accessible model available at the time of experimentation, while DeepSeek-V3 was included due to its competitive performance relative to GPT-4o. Meta-Llama-3-8B-Instruct was selected due to its established integration within our experimentation environment. Further, this selection allowed us to evaluate performance across different model scales, ensuring the broader applicability of our results. We used an 8-bit quantized GGUF version of Llama3-8B, enabling execution on lower-end hardware, while GPT-4o and DeepSeek-V3 were accessed via their publicly available online interfaces.  
+We selected GPT-4o as it was the most capable freely accessible model available at the time of experimentation, while DeepSeek-V3 was included due to its competitive performance relative to GPT-4o. Meta-Llama-3-8B-Instruct was selected due to its established integration within our experimentation environment. Further, this selection allowed us to evaluate performance across different model scales, ensuring the broader applicability of our results.
+
+We used an 8-bit quantized GGUF version of Llama3-8B, enabling execution on lower-end hardware, while GPT-4o and DeepSeek-V3 were accessed via their publicly available online interfaces.  
 
 The overall workflow, from the use of natural language definitions for generating LESS requirements to test case generation, is illustrated in [this diagram](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/images/workflow.png).
 
