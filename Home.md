@@ -6,7 +6,7 @@ Please follow the following sections for getting started:
 
 1. [Application Modes and Usage](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/wiki/Application-Modes-and-Usages)
 2. Case Studies  
-  a. The Berlin Hearts GmbH VAD case study.  
+  a. [The Berlin Hearts GmbH VAD case study.](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/wiki/The-VAD-Case-Study)  
   b. The E-GAS case study.
 
 
