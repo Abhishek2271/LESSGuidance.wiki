@@ -1,12 +1,18 @@
-#### About:
+## About:
 The experiments described in the original paper were derived from an industrial case study on cardiac assist systems. The case study specifies multiple LESS-formatted requirements that focus on the safety and security specifications of a Ventricular Assist Device (VAD), a medical device that supports the function of the human heart by pumping blood. Thus, the LESS vocabulary and the individual requirements were from the LESS VAD specification document.
 The original software specification for the VAD case study is written by application engineers in plain text. We wanted to investigate the capabilities of
 LLMs to automatically generate formalized requirements and test cases from these natural language documents.
 
-#### Models:
+## Models:
 
-In our experiments, we aimed to benchmark different LLMs. We selected GPT-4o [13] and DeepSeek v3 [3] as larger competitive models and Meta-Llama-
-3-8B-Instruct [6] as a smaller, locally deployable model. We selected GPT-4o as it was the most capable freely accessible model available at the time of experimentation, while DeepSeek-V3 was included due to its competitive performance relative to GPT-4o. Meta-Llama-3-8B-Instruct was selected due to its established integration within our experimentation environment. Further, this selection allowed us to evaluate performance across different model scales, ensuring the broader applicability of our results. We used an 8-bit quantized GGUF version of Llama3-8B, enabling execution on lower-end hardware, while GPT-4o and DeepSeek-V3 were accessed via their publicly available online interfaces.  
+In our experiments, we aimed to benchmark different LLMs. We selected:
+
+GPT-4o and DeepSeek v3 as larger competitive models, and   
+Meta-Llama-3-8B-Instruct as a smaller, locally deployable model.  
+
+**Why these models?**
+
+We selected GPT-4o as it was the most capable freely accessible model available at the time of experimentation, while DeepSeek-V3 was included due to its competitive performance relative to GPT-4o. Meta-Llama-3-8B-Instruct was selected due to its established integration within our experimentation environment. Further, this selection allowed us to evaluate performance across different model scales, ensuring the broader applicability of our results. We used an 8-bit quantized GGUF version of Llama3-8B, enabling execution on lower-end hardware, while GPT-4o and DeepSeek-V3 were accessed via their publicly available online interfaces.  
 
 The overall workflow, from the use of natural language definitions for generating LESS requirements to test case generation, is illustrated in [this diagram](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/images/workflow.png).
 
