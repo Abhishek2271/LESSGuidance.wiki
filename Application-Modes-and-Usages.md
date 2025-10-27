@@ -26,11 +26,12 @@
       **Steps:**
       
       1. The program will run in the **default mode**.
-         This mode uses prompts in the `/prompts` directory to generate LESS requirements from given NLP requirements.
+         This mode uses prompts in the *prompt_location* variable in the [core.py](https://github.com/Abhishek2271/LESSGuidance/blob/main/core.py) file to generate LESS requirements from given NLP requirements.
       2. The requirements are validated using lex grammar. Correct and incorrect requirements are saved in separate files.
       3. Correct requirements are used to generate the ESS file and test cases.
       4. The generated test cases are saved in the `/Results` folder.
       
+To provide new prompt please assign the corresponding location to the *prompt location* variable 
       </details>
       
       ---
@@ -87,9 +88,9 @@
       **Steps:**
       
       1. The program will run in **test generation mode**.
-      2. This mode uses the prompt file `prompt_2_test_gen.txt` located in the `test_generation/1_through_less` folder (as defined in the `test_prompt_location` variable).
+      2. This mode uses the location specified in the *test_prompt_location* variable in the [core.py](https://github.com/Abhishek2271/LESSGuidance/blob/main/core.py) file.
       3. The given requirements are converted to test cases based on `test_ZSS_01`.
-      4. Results are saved in the `/results` folder.
+      4. Results are saved in the `/Results` folder.
       
       </details>
       
@@ -116,7 +117,7 @@
       **Steps:**
       
       1. The program will run in **test generation (NLP-to-test) mode**.
-      2. This mode uses the prompt file `prompt_nlp_test.txt` located in the `test_generation/1_through_less` folder (as defined in the `nlp_to_test` variable).
+      2. This mode uses location specified in the `nlp_to_test` variable in [core.py](https://github.com/Abhishek2271/LESSGuidance/blob/main/core.py) file.
       3. The given requirements are converted to test cases based on `test_ZSS_01`.
       4. Results are saved in the `/results` folder.
       
