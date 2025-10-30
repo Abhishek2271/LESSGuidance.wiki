@@ -1,9 +1,9 @@
-## About:
+## About
 The experiments described in the original paper were derived from an industrial case study on cardiac assist systems. The case study specifies multiple LESS-formatted requirements that focus on the safety and security specifications of a Ventricular Assist Device (VAD), a medical device that supports the function of the human heart by pumping blood. Thus, the LESS vocabulary and the individual requirements were from the LESS VAD specification document.
 The original software specification for the VAD case study is written by application engineers in plain text. We wanted to investigate the capabilities of
 LLMs to automatically generate formalized requirements and test cases from these natural language documents.
 
-## Models:
+## Models
 
 In our experiments, we aimed to benchmark different LLMs. We selected:
 
