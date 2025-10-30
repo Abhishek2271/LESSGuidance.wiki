@@ -10,5 +10,9 @@ The figure below shows a technical safety requirement expressed in LESS. As can 
 
 The LESS grammar is defined using Extended Backus-Naur Form (EBNF) and is implemented in Python using the textX framework. The [/grammar/less.tx](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/grammar/less.tx) file defines this grammar.
 
-A LESS specification document that contains the safety and security requirements of a project consists of two parts: The first part describes the vocabulary that the requirements can use. For instance, terms for process verbs, components, states, variables, object attributes, etc. The second part of a specification document contains the individual requirements, each of which is described by a LESS expression. It can be supplemented by additional information such as the Requirement ID, the identifier of the parent requirement, the requirement classification and its integrity/criticality. The vocabulary is define in a .ess file. For instance, for E-GAS case study: [/grammar/EGAS_specifications.ess](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/grammar/EGAS_specifications.ess).
+A LESS specification document that contains the safety and security requirements of a project consists of two parts: 
+
+The **first part** describes the vocabulary that the requirements can use. For instance, terms for process verbs, components, states, variables, object attributes, etc. 
+
+The **second part** of a specification document contains the individual requirements, each of which is described by a LESS expression. It can be supplemented by additional information such as the Requirement ID, the identifier of the parent requirement, the requirement classification and its integrity/criticality. The vocabulary is define in a .ess file. For instance, for E-GAS case study: [/grammar/EGAS_specifications.ess](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/grammar/EGAS_specifications.ess).
 
