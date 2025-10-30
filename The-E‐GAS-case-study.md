@@ -29,51 +29,51 @@ The overall workflow, from the use of natural language definitions for generatin
 
 #### (1) From Natural Language (NL) requirements to LESS-Formatted requirements:
 <details>
-*Total NL requirements:* 30 (extracted from the LESS requirements).   
+_Total NL requirements:_ 30 (extracted from the LESS requirements).   
 
-*Total number of LESS specs:* 30 Originally, these requirements were written by the engineers during the use case implementation.
+_Total number of LESS specs:_ 30 Originally, these requirements were written by the engineers during the use case implementation.
 
-*Ground truth:* A json file is available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/logs/0_Ground_Truth/Requirement_generation/EGAS_ALL_NLP_LESS_Pair.json), a word file is available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/logs/0_Ground_Truth/Requirement_generation/EGAS_case_study_GT.docx).   
+_Ground truth:_ A json file is available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/logs/0_Ground_Truth/Requirement_generation/EGAS_ALL_NLP_LESS_Pair.json), a word file is available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/logs/0_Ground_Truth/Requirement_generation/EGAS_case_study_GT.docx).   
 
-*Prompt*: [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing LESS and NL pairs, Followed by the task that asked LLMs to convert the given NL requirements to LESS equivalent. Prompt used are available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/prompts/EGAS/prompt_14.txt). All models were given the same prompt.
+_Prompt: _[LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing LESS and NL pairs, Followed by the task that asked LLMs to convert the given NL requirements to LESS equivalent. Prompt used are available [here](https://github.com/Abhishek2271/LESSGuidance/blob/main/prompts/EGAS/prompt_14.txt). All models were given the same prompt.
 
 *LLMs*: ChatGPT-5 Instant, DeepSeek V3.2, and Meta-LLAMA 4  
 
-*results*: First tab (NL_TO_LESS) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx)  
+_results:_ First tab (NL_TO_LESS) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx)  
 </details>
 
 #### (2) From LESS requirements to test case generation:
 <details>
-*Total LESS requirements:* 18 (GPT-5), 15 (LLAMA 4), 21 (DeepSeek V3.2). These numbers correspond to the NL equivalents of the correct (syntactically correct or semantically correct) LESS requirement generations from NL --> LESS requirement generation above (see. 1) for each individual models.  
+_Total LESS requirements:_ 18 (GPT-5), 15 (LLAMA 4), 21 (DeepSeek V3.2). These numbers correspond to the NL equivalents of the correct (syntactically correct or semantically correct) LESS requirement generations from NL --> LESS requirement generation above (see. 1) for each individual models.  
  
-*Prompt*: [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing LESS requirement to corresponding test case, Followed by the task that asked LLMs to generate test cases from given LESS requirements. The prompts are in the corresponding folders for each models [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS).  
+_Prompt:_ [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing LESS requirement to corresponding test case, Followed by the task that asked LLMs to generate test cases from given LESS requirements. The prompts are in the corresponding folders for each models [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS).  
 
 Different models have different test generation task (although the grammar definition and the FSL examples are same) because the correctly genrated LESS requirements are different for different models.
 
-*LLMs*: ChatGPT-5, DeepSeek V3.2, and MetaLLAMA 4  
+_LLMs:_ ChatGPT-5, DeepSeek V3.2, and MetaLLAMA 4  
 
-*Ground Truth*: The test cases were generated separately for NL equivalents of the correctly generated LESS requirements for each individual models are within the "deterministic" folders within the corresponding model folders [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS) AND the test cases generated separately for correctly generated LESS requirements for each individual models are within the "deterministic" folders within the corresponding model folders [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS)
+_Ground Truth:_ The test cases were generated separately for NL equivalents of the correctly generated LESS requirements for each individual models are within the "deterministic" folders within the corresponding model folders [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS) AND the test cases generated separately for correctly generated LESS requirements for each individual models are within the "deterministic" folders within the corresponding model folders [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS)
 
 The test cases here were generated via a [Python script](https://github.com/Abhishek2271/LESSGuidance/tree/main/test_generation). 
 
-*results*: Second tab (Exp_LESS_TO_TestCase) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx) 
+_results:_ Second tab (Exp_LESS_TO_TestCase) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx) 
 </details>
 
 
 #### (3) From NL requirements to test case generation:
 <details>
-*Total NL requirements:* 18 (GPT-5), 15 (LLAMA 4), 21 (DeepSeek V3.2). These numbers correspond to the NL equivalents of the correct (syntactically correct or semantically correct) LESS requirement generations from NL --> LESS requirement generation above (see. 1) for each individual model. 
+_Total NL requirements:_ 18 (GPT-5), 15 (LLAMA 4), 21 (DeepSeek V3.2). These numbers correspond to the NL equivalents of the correct (syntactically correct or semantically correct) LESS requirement generations from NL --> LESS requirement generation above (see. 1) for each individual model. 
  
-*Prompt*: [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing NL requirement to corresponding test case, Followed by the task that asked LLMs to generate test cases from given NL requirements. The prompts are in the corresponding folders for each models [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS).  
+_Prompt:_ [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples containing NL requirement to corresponding test case, Followed by the task that asked LLMs to generate test cases from given NL requirements. The prompts are in the corresponding folders for each models [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/less_test_generation/EGAS).  
 
 
 Different models have different test generation task (although the grammar definition and the FSL examples are same) because the correctly genrated LESS requirements are different for different models. 
 
-*LLMs*: ChatGPT-5, DeepSeek V3.2, and MetaLLAMA 4  
+_LLMs:_ ChatGPT-5, DeepSeek V3.2, and MetaLLAMA 4  
 
-*Ground Truth*: The ground truth contained LESS requirements and their corresponding test cases. The deterministically generated test cases (for all LESS requirements) are [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/deterministic_all/EGAS). For this part of the experiments, we simply replaced the LESS requirements in the test cases with the NL equivalents manually and compared the generated test cases for the given NL.
+_Ground Truth:_ The ground truth contained LESS requirements and their corresponding test cases. The deterministically generated test cases (for all LESS requirements) are [here](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/deterministic_all/EGAS). For this part of the experiments, we simply replaced the LESS requirements in the test cases with the NL equivalents manually and compared the generated test cases for the given NL.
 
 The test cases here were generated via a [Python script](https://github.com/Abhishek2271/LESSGuidance/tree/main/test_generation). 
 
-*results*: Second tab (Exp_NL_TO_TestCase) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx) 
+_results:_ Second tab (Exp_NL_TO_TestCase) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx) 
 </details>
