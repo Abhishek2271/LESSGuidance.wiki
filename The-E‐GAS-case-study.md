@@ -93,9 +93,11 @@ _Ground Truth:_ The ground truth contained LESS requirements and their correspon
 The test cases here were generated via a [Python script](https://github.com/Abhishek2271/LESSGuidance/tree/main/test_generation). 
 
 _Results:_ Second tab (Exp_NL_TO_TestCase) of the [Results_EGAS.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_EGAS.xlsx) 
-</details>
+
 
 **Analysis of results**:  
 Further, the detailed analysis of results, which involves: incorrect generation (mentioning the exact type of error along with the error portion of the generation) and exact matches are in the .docx files within the corresponding [model folders](https://github.com/Abhishek2271/LESSGuidance/tree/main/Results/logs/test_generation/nlp_test_generation). 
 
 The logs within each model folder show results from each run. The run with the suffix (_TAKEN) represents the run that was finally selected to show in the table, because this run generated the most correct results (best of three).
+
+</details>
