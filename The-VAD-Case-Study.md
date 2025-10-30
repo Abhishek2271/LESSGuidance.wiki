@@ -18,4 +18,15 @@ We used an 8-bit quantized GGUF version of Llama3-8B, enabling execution on lowe
 
 The overall workflow, from the use of natural language definitions for generating LESS requirements to test case generation, is illustrated in [this diagram](https://github.com/Abhishek2271/LESSGuaidanceForRequirementFormalization/blob/main/images/workflow.png).
 
+**The vocabulary (contained in the .ess file) and the LESS requirements themselves are confidential. We only present aggregate numbers)**
+
 #### From Natural Language (NL) requirements to LESS-Formatted requirements:
+*Total NL requirements:* 35 (extracted from the LESS requirements).   
+
+*Total number of LESS specs:* 35 Originally, these requirements were written by the engineers during the use case implementation.   
+
+*Prompt*: [LESS grammar](https://github.com/Abhishek2271/LESSGuidance/blob/main/grammar/less.tx) in natural language, followed by the FSL examples, Followed by the task that asked LLMs to convert the given NL requirements to LESS equivalent  
+
+*LLMs*: ChatGPT-4o, DeepSeek V3, and MetaLLAMA 3  
+
+*results*: First tab (NL_TO_LESS) of the [Results_VAD.xlsx](https://github.com/Abhishek2271/LESSGuidance/blob/main/Results/Results_VAD.xlsx)  
