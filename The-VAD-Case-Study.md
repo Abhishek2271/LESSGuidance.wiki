@@ -50,7 +50,7 @@ The overall workflow, from the use of natural language definitions for generatin
 </details>
 
 
-#### (2) From LESS requirements to test case generation:
+#### (3) From LESS requirements to test case generation:
 <details>
 *Total LESS requirements:* 22 (GPT4-0), 15 (LLAMA 3), 22 (DeepSeek V3). These numbers correspond to the correct (syntactically correct or semantically correct) LESS requirement generations from NL --> LESS requirement generation above (see. 1).  
  
