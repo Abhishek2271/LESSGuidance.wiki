@@ -1,4 +1,4 @@
-LESS follows the principles of the research discipline Controlled Natural Languages and is based on a template that corresponds to the general grammatical structure of a sentence in the natural. Only sentences that follow this template are valid LESS sentences or LESS expressions.
+LESS follows the principles of the research discipline Controlled Natural Languages and is based on a template that corresponds to the general grammatical structure of a sentence in the natural language. Only sentences that follow this template are valid LESS sentences or LESS expressions.
 
 The figure below shows a technical safety requirement expressed in LESS. As can be seen, LESS enables safety and security requirements to be defined without complex mathematical notations. 
 
